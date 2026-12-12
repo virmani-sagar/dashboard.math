@@ -51,6 +51,14 @@
 ],
 
       "assignments": [
+          {
+  "title": "Complete Grade 6 Mathematics Practice Test",
+  "description": "Comprehensive practice worksheet covering all topics and concepts.",
+  "file": "GOOGLE_DRIVE_FILE_ID",
+  "date": "2026-12-12",
+  "type": "PDF",
+  "source": "google_drive"
+},
         {
           "title": "Percentage Practice",
           "description": "Percentage Practice Worksheet",
@@ -99,7 +107,16 @@
 ],
 
       "assignments": [
-                    {
+
+          {
+  "title": "Complete Grade 8 Mathematics Practice Test",
+  "description": "Comprehensive practice worksheet covering all topics and concepts.",
+  "file": "GOOGLE_DRIVE_FILE_ID",
+  "date": "2026-12-12",
+  "type": "PDF",
+  "source": "google_drive"
+},
+           {
           "title": "Unit 3 Scatter Plots & Associations",
           "description": "Scatter Plots & Associations Worksheet",
           "file": "assignments/grade8/Unit 3 Practice Test - Scatter Plots & Associations.pdf",
